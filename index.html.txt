@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lahuán | Turismo Consciente y Bienestar</title>
+    <style>
+        /* Paleta de colores oficial Lahuán */
+        :root {
+            --verde-profundo: #0A4D4A;
+            --turquesa-oscuro: #133A3A;
+            --naranja-acento: #E67E22;
+            --gris-neblina: #F4F6F6;
+            --blanco: #FFFFFF;
+            --texto-oscuro: #2C3E50;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--texto-oscuro);
+            background-color: var(--blanco);
+            line-height: 1.6;
+        }
+
+        /* Cabecera / Hero Section */
+        .hero {
+            background: linear-gradient(rgba(10, 77, 74, 0.8), rgba(19, 58, 58, 0.9)), url('https://unsplash.com') no-repeat center center/cover;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--blanco);
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 600px;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .btn-cta {
+            background-color: var(--naranja-acento);
+            color: var(--blanco);
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: background 0.3s ease;
+        }
+
+        .btn-cta:hover {
+            background-color: #D35400;
+        }
+
+        /* Sección Propósito */
+        .proposito {
+            padding: 60px 20px;
+            text-align: center;
+            background-color: var(--gris-neblina);
+        }
+
+        .proposito h2 {
+            color: var(--verde-profundo);
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .proposito p {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+
+        /* Sección Experiencia Piloto (Catálogo) */
+        .experiencias {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .experiencias h2 {
+            text-align: center;
+            color: var(--verde-profundo);
+            font-size: 2rem;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            display: flex;
+            background: var(--blanco);
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+            margin-bottom: 30px;
+        }
+
+        .card-img {
+            flex: 1;
+            background: url('https://unsplash.com') no-repeat center center/cover;
+            min-height: 300px;
+        }
+
+        .card-content {
+            flex: 1;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .card-content h3 {
+            color: var(--turquesa-oscuro);
+            margin-top: 0;
+            font-size: 1.6rem;
+        }
+
+        .tags {
+            margin: 10px 0 20px 0;
+        }
+
+        .tag {
+            background-color: var(--gris-neblina);
+            color: var(--verde-profundo);
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            margin-right: 5px;
+            font-weight: bold;
+        }
+
+        .precio {
+            font-size: 1.5rem;
+            color: var(--verde-profundo);
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        /* Pilares de Impacto */
+        .pilares {
+            background-color: var(--verde-profundo);
+            color: var(--blanco);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .grid-pilares {
+            display: flex;
+            justify-content: space-around;
+            max-width: 1000px;
+            margin: 40px auto 0 auto;
+            gap: 20px;
+        }
+
+        .pilar {
+            flex: 1;
+            padding: 20px;
+        }
+
+        .pilar h3 {
+            color: var(--naranja-acento);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--turquesa-oscuro);
+            color: var(--blanco);
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+
+        /* Adaptación para Celulares */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .card { flex-direction: column; }
+            .grid-pilares { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabecera principal -->
+    <header class="hero">
+        <h1>LAHUÁN</h1>
+        <p>Desconecta tu mente. Conecta con el sur. Viajes conscientes y bienestar en la Región de Los Lagos.</p>
+        <a href="#piloto" class="btn-cta">Reservar Experiencia</a>
+    </header>
+
+    <!-- Nuestro Propósito -->
+    <section class="proposito">
+        <h2>Un respiro para ti, un respiro para la tierra</h2>
+        <p>Vivimos corriendo, conectados a pantallas y desconectados de nosotros mismos. En Lahuán seleccionamos cuidadosamente experiencias de ecoterapia y bienestar guiadas por expertos locales para devolverte la calma, operando de forma 100% digital y remota.</p>
+    </section>
+
+    <!-- Catálogo con la Experiencia Piloto -->
+    <section class="experiencias" id="piloto">
+        <h2>Experiencias Disponibles</h2>
+        <div class="card">
+            <div class="card-img"></div>
+            <div class="card-content">
+                <h3>Lahuán Raíces: Bienestar y Selva Valdiviana</h3>
+                <div class="tags">
+                    <span class="tag">⏱️ Full Day</span>
+                    <span class="tag">🟢 Dificultad Baja</span>
+                    <span class="tag">🧘 Ecoterapia</span>
+                </div>
+                <p>Vive un día de desconexión digital absoluta. Incluye traslado privado desde Puerto Montt/Puerto Varas, caminata sensorial (Baño de Bosque) guiada por una terapeuta experta, almuerzo casero con productos locales y un taller de oficios tradicionales.</p>
+                <div class="precio">$75.000 CLP <span style="font-size: 0.9rem; font-weight: normal; color: #7f8c8d;">/ por persona</span></div>
+                <!-- Enlace directo a tu WhatsApp para cerrar la venta -->
+                <a href="https://wa.me" class="btn-cta" style="text-align:center;" target="_blank">Consultar por WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- El Sello Lahuán -->
+    <section class="pilares">
+        <h2>El Sello Lahuán</h2>
+        <div class="grid-pilares">
+            <div class="pilar">
+                <h3>Operación Local</h3>
+                <p>Tu inversión va directo a guías certificados, transportistas locales y familias de la comunidad.</p>
+            </div>
+            <div class="pilar">
+                <h3>Huella Mínima</h3>
+                <p>Diseñamos rutas bajo estrictos estándares de sustentabilidad y conservación ambiental.</p>
+            </div>
+            <div class="pilar">
+                <h3>Impacto Social</h3>
+                <p>El 5% de tu viaje financia directamente talleres de ecoterapia para jóvenes en centros de rehabilitación.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2026 Lahuán Conscious Travel. Operación 100% Digital desde la Región de Los Lagos, Chile.</p>
+    </footer>
+
+</body>
+</html>
